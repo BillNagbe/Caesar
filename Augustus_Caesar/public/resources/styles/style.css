@@ -1,0 +1,49 @@
+*, body {
+    background: #090929;
+    color: #eee;
+    position: relative;
+}
+
+.row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 1rem 2rem;
+}
+
+.row h3 {
+    width: 100%;
+}
+
+
+.navigation ul {
+    outline: 1px solid;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: .5rem 1.5rem;
+    width: 100%;
+    border-radius: 15px;
+}
+
+.navigation ul li {
+    list-style: none;
+}
+
+.navigation ul li a {
+    text-decoration: none;
+}
+
+.navigation ul li a:hover {
+    text-decoration: underline;
+    padding: .625rem 0rem;
+}
+
+
+
+.header {
+    font-size: 2rem;
+}
+
